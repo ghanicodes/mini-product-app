@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mini Product Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="title">Add New Product</div>
+    <div class="subtitle">Fill the form to add a product.</div>
+
+    <form aria-label="product form">
+        <div>
+            <label for="title">Product Title</label>
+            <input type="text" id="title" name="title" placeholder="Classic backpack" />
+        </div>
+        <div>
+            <label for="price">Price (PKR)</label>
+            <input type="number" id="price" name="price" placeholder="2499" />
+        </div>
+        <div class="full">
+            <label for="name">Product Name</label>
+            <input type="text" id="name" name="name" placeholder="Product Name..." />
+        </div>
+        <div class="full">
+            <label for="category">Category</label>
+            <select id="category" name="category">
+                <option value="">Choose category</option>
+                <option>Electronics</option>
+                <option>Clothing</option>
+                <option>Home</option>
+                <option>Accessories</option>
+                <option>Other</option>
+            </select>
+        </div>
+        <div class="full">
+            <label for="desc">Description</label>
+            <textarea id="desc" name="desc" placeholder="Short product description..."></textarea>
+        </div>
+        <div class="full controls">
+            <button type="submit" class="btn btn-primary" onclick="addProduct(event)">Add Product</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+        </div>
+    </form>
+</div>
+
+<div id="productContainer" class="product-container"></div>
+<script src="app.js"></script>
+</body>
+</html>
